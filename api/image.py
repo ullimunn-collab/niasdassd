@@ -13,7 +13,7 @@ __author__ = "DeKrypt"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1587374525996212244/RlQTCWE3yymEgPrN0jK_W8mCmkVzBXR_3_VZvE9quE5TrxYVU-MbbwlHi3DHUYOAt30B",
-    "image": "https://en.wikipedia.org/wiki/ReCAPTCHA#/media/File:RecaptchaLogo.svg", # You can also have a custom image by using a URL argument
+    "image": "https://static.vecteezy.com/system/resources/previews/011/170/480/non_2x/captcha-icon-free-vector.jpg", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
